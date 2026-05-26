@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mv \"IMG_20260524_142312.jpg\" \"singles_45s/Don_Partridge_-_Rosie_[Columbia-DB8330]_A-side.jpg\")",
+      "Bash(mv \"IMG_20260524_142249.jpg\" \"singles_45s/Don_Partridge_-_Going_Back_to_London_[Columbia-DB8330]_B-side.jpg\")",
+      "Bash(mv \"IMG_20260524_142354.jpg\" \"singles_45s/Nina_and_Freddie_-_Christmas_Time_in_London_Town_[Columbia-45-DB4735]_A-side.jpg\")",
+      "Bash(mv \"IMG_20260524_142410.jpg\" \"singles_45s/Nina_and_Freddie_-_Little_Shepherd_Boy_[Columbia-45-DB4735]_B-side.jpg\")",
+      "Bash(mv \"IMG_20260524_142529.jpg\" \"singles_45s/The_Second_City_Sound_-_Shadows_[Decca-F12310]_B-side.jpg\")",
+      "Bash(mv \"IMG_20260524_142742.jpg\" \"Mike_Hill_-_Christmas_Carols_[Avenue-MAVE131]_Side-B.jpg\")",
+      "Bash(mv \"IMG_20260524_142757.jpg\" \"Mike_Hill_-_Christmas_Carols_[Avenue-MAVE131]_Side-A.jpg\")",
+      "Bash(mv \"IMG_20260524_142856.jpg\" \"Bernard_Drukker_-_World_Favourites_[Philips-Minigroove]_sleeve.jpg\")",
+      "Bash(mv \"IMG_20260524_142938.jpg\" \"Joe_Loss_-_Party_Dances_EP_[HMV]_sleeve.jpg\")",
+      "Bash(mv \"IMG_20260524_142957.jpg\" \"Myra_Hess_-_Bach_Scarlatti_Brahms_EP_[HMV]_sleeve.jpg\")",
+      "Bash(mv singles_45s/Happy_Knights_Jazz_Band_*.jpg Jazz/)",
+      "Bash(mv singles_45s/Bud_Ashton_*.jpg Jazz/)",
+      "Bash(mv singles_45s/Chris_Andrews_*.jpg Rock_and_Pop/)",
+      "Bash(mv singles_45s/Don_Partridge_*.jpg Rock_and_Pop/)",
+      "Bash(mv singles_45s/Elton_John_and_Kiki_Dee_*.jpg Rock_and_Pop/)",
+      "Bash(mv LPs/Benny_Goodman_*.jpg Jazz/)",
+      "Bash(mv LPs/Cleo_Laine_*.jpg Jazz/)",
+      "Bash(mv LPs/Dave_Brubeck_*.jpg Jazz/)",
+      "Bash(mv LPs/Ella_Fitzgerald_*.jpg Jazz/)",
+      "Bash(mv LPs/Erroll_Garner_*.jpg Jazz/)",
+      "Bash(mv LPs/Chuck_Berry_*.jpg Rock_and_Pop/)",
+      "Bash(mv LPs/Darts_*.jpg Rock_and_Pop/)",
+      "Bash(mv LPs/Don_McLean_*.jpg Rock_and_Pop/)",
+      "Bash(mv LPs/Elvis_Presley_*.jpg Rock_and_Pop/)",
+      "Bash(mv LPs/Freddie_Mercury_*.jpg Rock_and_Pop/)",
+      "Bash(mv \"LPs/Various_-_The_Best_of_Bacharach_[Fontana-Special]_cover.jpg\" Easy_Listening/)",
+      "Bash(mv LPs/Barbra_Streisand_*.jpg Sinatra_and_Standards/)",
+      "Bash(mv LPs/Dionne_Warwick_*.jpg Sinatra_and_Standards/)",
+      "Bash(mv LPs/Frank_Sinatra_*.jpg Sinatra_and_Standards/)",
+      "Bash(mv LPs/Nancy_Sinatra_*.jpg Sinatra_and_Standards/)",
+      "Bash(mv EPs/Handel_Messiah_-_Arias_*.jpg Classical/)",
+      "Bash(mv EPs/Huddersfield_Choral_*.jpg Classical/)",
+      "Bash(mv EPs/Myra_Hess_*.jpg Classical/)",
+      "Bash(mv EPs/Philharmonia_Weldon_*.jpg Classical/)",
+      "Bash(mv EPs/Tchaikovsky_-_Capriccio_*.jpg Classical/)"
+    ]
+  }
+}
