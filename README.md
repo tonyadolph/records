@@ -227,7 +227,7 @@
 - **Rod Stewart** — *Best of Vol. 2* [Mercury] · LP  
   [Cover](<Rock_and_Pop/Rod_Stewart_-_Best_of_Vol2_[Mercury]_cover.jpg>)
 
-- **Santana** — *Greatest Hits* [CBS] · LP  
+- **Santana** — *Greatest Hits*  **SOLD** [CBS] · LP  
   [Cover](<Rock_and_Pop/Santana_-_Greatest_Hits_[CBS]_cover.jpg>)
 
 - **Simon & Garfunkel** — *Greatest Hits* [CBS] · LP  

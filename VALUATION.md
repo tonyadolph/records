@@ -53,7 +53,7 @@
 | 32 | Barry White | Stone Gon' | Pye | LP | 8–15 | UK Pye original of his debut album. |
 | 33 | Simon & Garfunkel | Greatest Hits | CBS | LP | 5–15 | Clean copy would be £10+. |
 | 34 | Genesis | Genesis | Charisma 1983 | LP | 5–15 | Self-titled. Demand from prog rock collectors. |
-| 35 | Santana | Greatest Hits | CBS | LP | 5–15 | Consistently solid. |
+| 35 | Santana | Greatest Hits | CBS | LP | 5–15 | Consistently solid. **SOLD** |
 | 36 | Gladys Knight & the Pips | 20 Golden Greats | Buddah | LP | 5–15 | |
 | 37 | The Mamas & the Papas | *see above* | | | | |
 

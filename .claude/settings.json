@@ -35,7 +35,8 @@
       "Bash(mv EPs/Huddersfield_Choral_*.jpg Classical/)",
       "Bash(mv EPs/Myra_Hess_*.jpg Classical/)",
       "Bash(mv EPs/Philharmonia_Weldon_*.jpg Classical/)",
-      "Bash(mv EPs/Tchaikovsky_-_Capriccio_*.jpg Classical/)"
+      "Bash(mv EPs/Tchaikovsky_-_Capriccio_*.jpg Classical/)",
+      "WebSearch"
     ]
   }
 }
