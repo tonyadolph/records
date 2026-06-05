@@ -24,7 +24,7 @@
 | 10 | Frank Sinatra | No One Cares | Capitol | LP | **15–40** | UK Capitol original (not MFP reissue). One of Sinatra's most emotionally powerful albums. |
 | 11 | The Drifters | Golden Hits | Atlantic | LP | **15–40** | UK Atlantic original. Consistent collector demand. |
 | 12 | Freddie Mercury | Mr Bad Guy | CBS 1985 | LP | **15–40** | First pressing 1985. Mercury solo market strong post-Bohemian Rhapsody cultural revival. |
-| 13 | The Beach Boys | Smiley Smile | EMI | LP | **15–35** | Cult album. UK EMI pressing. Psychedelic pop collectors prize this. |
+| 13 | The Beach Boys | Smiley Smile | EMI | LP | **15–35** | **SOLD** Cult album. UK EMI pressing. Psychedelic pop collectors prize this. |
 | 14 | The 5th Dimension | Up, Up and Away | Soul City | LP | **15–35** | Original Soul City pressing (not a budget reissue). Rare US soul label. |
 
 ---
@@ -52,7 +52,7 @@
 | 31 | Ray Charles | Invites You to Listen | T-EMI | LP | 8–15 | |
 | 32 | Barry White | Stone Gon' | Pye | LP | 8–15 | UK Pye original of his debut album. |
 | 33 | Simon & Garfunkel | Greatest Hits | CBS | LP | 5–15 | Clean copy would be £10+. |
-| 34 | Genesis | Genesis | Charisma 1983 | LP | 5–15 | Self-titled. Demand from prog rock collectors. |
+| 34 | Genesis | Genesis | Charisma 1983 | LP | 5–15 | **SOLD* *Self-titled. Demand from prog rock collectors. |
 | 35 | Santana | Greatest Hits | CBS | LP | 5–15 | Consistently solid. **SOLD** |
 | 36 | Gladys Knight & the Pips | 20 Golden Greats | Buddah | LP | 5–15 | |
 | 37 | The Mamas & the Papas | *see above* | | | | |
